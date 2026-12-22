@@ -242,3 +242,20 @@ Local typecheck, lint, production build, Vitest 21/21 and Chromium 14/14 passed 
 Added felt, upholstery, finish and color swatches on four product pages. Cards and comparison link to the picker. The finish travels in the URL, saved list and cart. Original slug-only entries map to the first option in prototype order. Keep that order stable. Swatches are illustrative and product drawings stay unchanged. Shopify selection remains separate.
 
 Local typecheck, lint, production build, 22/22 Vitest and 16/16 Chromium journeys passed. No skips. Two initial browser failures came from reloading before cart navigation completed. Both passed after waiting for the cart heading. Tests cover keyboard focus, reloading, separate quantities and saved links at 320 and 1440. Other engines, live commerce and full accessibility review were outside this pass.
+
+## Review of c6099be · 2026-12-22
+
+Review only. No application changes. Production build, typecheck, lint, 22/22 unit tests and 16/16 Chromium journeys passed locally with zero skips. A separate production Chromium crawl of 55 linked routes at 320px with reduced motion found no document-level horizontal overflow. This does not establish WCAG conformance. Other browsers, live Shopify, deployment and a full accessibility audit were not tested.
+
+### Reproduced outside the passing suite
+
+1. High priority. In Build My Space add the first nine products and reload. The editor accepted Demo $10,459.85 and the decoder returned an invalid link and empty plan. The editor has no limit and the schema caps items at eight. Share one limit, support recovery for existing over-limit links and test reload at both boundaries.
+2. High priority. Open /shop with a q value of 119 ASCII letters followed by 🎱. Production returned HTTP 500. Slicing at 120 UTF-16 units left half the character for encodeURIComponent. Truncate at a complete character boundary and test category links.
+3. Keyboard. Submit chess from the search field under Games. After the results load focus is on BODY. Restore focus and announce the result count. An invalid category also shows all products with no active filter. Normalize the category before rendering the form and navigation.
+4. Performance. At 320px /shop requested all 24 SVGs before scrolling. The files total about 22 KB before compression. Measure before prioritizing lazy loading. Prefer native lazy loading for larger future artwork.
+
+### Code review and launch gaps
+
+- The catalog mixes 24 imported listings and eight concept items. Only four concept items have planner geometry. The prototype contains 22 sample dimension records. Map only applicable geometry, preserve unverified labels and avoid implying a fit check for budget-only items. Three custom collections differ from the five prototype collections.
+- The Shopify view is a separate first page of 24 products and ten variants per product. A checkout failure redirects to a fresh selection, discarding quantities. The client allows more than 100 distinct selections but the server rejects them. Preserve choices for review without resubmitting changed prices. Test against a development store before launch. Hosted sign-in creates no storefront session.
+- Keep noindex for the demo. Define a production indexing policy before launch. Update README status and separate historical setup guidance. Centralize remaining promotional copy in site config. Avoid duplicating the complete CI suite on both branch push and PR unless intentional.
