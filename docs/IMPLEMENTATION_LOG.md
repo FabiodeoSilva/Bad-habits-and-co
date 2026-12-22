@@ -224,3 +224,9 @@ Typecheck, lint and production build passed locally. Vitest 10/10. Initial brows
 Added /build-my-space, product fit links, scaled SVG, room and ceiling inputs in feet rounded to inches, manual inch offsets, rotation, automatic placement, URL restoration and integer-cent budget totals. Pool table, arcade cabinet, popcorn machine and bar cart use illustrative dimensions and symmetric clearance fixtures only. Other products are budget-only. One of each product per plan. Rectangular checks reserve separate clearance areas. Auto-placement tries edges in both orientations without rearranging other pieces. Failure is not proof no arrangement exists. No doors, obstructions or delivery checks.
 
 Local typecheck, lint, production build, 15/15 Vitest and 12/12 Playwright Chromium passed, zero skipped. Planner journeys at 320 and 1440 cover budget, rotation, conflicts, placement, unknown dimensions, link reload and clearing. Build, lint and 12 browser tests passed again after refining the SVG border. Other browsers, full accessibility audit and live Shopify were not run.
+
+## Shopify handoff · 2026-12-22 · after 7645047
+
+Added opt-in /store and /account, server-side variant and price verification, cartCreate and a restricted HTTPS redirect. Demo cart and saved items remain local. Shopify hosts sign-in without a local customer session.
+
+Typecheck, lint, production build, Vitest 20/20 and Chromium 13/13 passed locally. Zero skipped. Validated both operations against the 2026-10 Storefront schema. Shopify responses were mocked. No live store, hosted sign-in, checkout, other browsers or full accessibility audit tested.

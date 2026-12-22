@@ -1,4 +1,18 @@
-# Shopify setup
+# Shopify setup for the current app
+
+Keep COMMERCE_MODE=demo by default. Vercel previews always use demo mode. To test a development store, configure the following server variables in .env.local and restart or rebuild after changes.
+
+- COMMERCE_MODE=shopify
+- SHOPIFY_STORE_DOMAIN=your-store.myshopify.com
+- SHOPIFY_STOREFRONT_TOKEN set to the private Storefront API token with product access. Never expose it to browser code.
+- SHOPIFY_API_VERSION=2026-10
+- SHOPIFY_CHECKOUT_ENABLED=false until ready to test hosted checkout
+
+Publish products to the Headless channel and verify US prices in USD. Visit /store for the first 24 products with up to 10 variants each. Quantities reset on navigation. The rest of the catalog and cart remain demo-only. Enable hosted customer accounts and check /account opens the correct store. There is no local sign-in session or saved-item sync.
+
+Set SHOPIFY_CHECKOUT_ENABLED=true to allow cart creation. If Shopify hosts checkout on another domain, set SHOPIFY_CHECKOUT_HOST to that verified exact hostname without protocol or path. Test with a development store and verify the redirect and quantities before enabling production. Keep the public origin intact through any reverse proxy. Set the flag back to false and redeploy to disable checkout.
+
+## Historical setup from the previous build (superseded)
 
 The store runs in **demo mode** until every Shopify variable is set on the server. This guide takes it
 to **live mode** with Shopify's Storefront API and Shopify's hosted checkout. The site never collects
