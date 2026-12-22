@@ -1,8 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useSyncExternalStore, useState, useRef } from "react";
-import { products } from "@/lib/catalog";
-import { type Basket, empty, restore, price, quantity, subtotal } from "@/lib/basket";
+
+import { type Basket, lines, empty, restore, price, quantity, subtotal } from "@/lib/basket";
 
 const key = "showroom:v1:basket";
 let memory: Basket | undefined;
@@ -65,25 +65,25 @@ export function Actions({id,onUnsave}:{id:string;onUnsave?:()=>void}) {
 export function List({saved=false}:{saved?:boolean}) {
   const state = useBasket();
   const heading = useRef<HTMLHeadingElement>(null);
-  const items = products.filter(p=>saved?state.saved.includes(p.slug):state.cart[p.slug]);
+  const items = lines.filter(p=>saved?state.saved.includes(p.id):state.cart[p.id]);
   return <main id="main" className="wrap shopping">
     <h1 tabIndex={-1} ref={heading}>{saved?"Saved items":"Your cart"}</h1>
     {!items.length && <p>{saved?"Nothing saved yet.":"A worrying display of self-control. Your cart is empty."}</p>}
-    {items.map(({slug,title,priceCents})=>{
-      const count = state.cart[slug] ?? 0;
-      return <article className="line" key={slug} aria-label={title}>
-        <Link href={"/products/"+slug}>{title}</Link>
+    {items.map(({id,href,title,priceCents})=>{
+      const count = state.cart[id] ?? 0;
+      return <article className="line" key={id} aria-label={title}>
+        <Link href={href}>{title}</Link>
         <span>{price(priceCents)} each</span>
-        {saved?<Actions id={slug} onUnsave={()=>heading.current?.focus()}/>:<>
+        {saved?<Actions id={id} onUnsave={()=>heading.current?.focus()}/>:<>
           <div className="tools">
-            <button aria-label={"Decrease "+title} aria-disabled={count===1} onClick={()=>count>1 && write(quantity(state,slug,count-1))}>−</button>
+            <button aria-label={"Decrease "+title} aria-disabled={count===1} onClick={()=>count>1 && write(quantity(state,id,count-1))}>−</button>
             <output>{count}</output>
-            <button aria-label={"Increase "+title} aria-disabled={count===99} onClick={()=>write(quantity(state,slug,count+1))}>+</button>
+            <button aria-label={"Increase "+title} aria-disabled={count===99} onClick={()=>write(quantity(state,id,count+1))}>+</button>
           </div>
           <strong>{price(priceCents*count)}</strong>
         </>}
         {!saved && <button className="underlink" onClick={()=>{
-          write(quantity(state,slug,0));
+          write(quantity(state,id,0));
           heading.current?.focus();
         }}>Remove</button>}
       </article>;

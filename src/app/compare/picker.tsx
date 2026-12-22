@@ -34,7 +34,7 @@ export function Compare({initial}:{initial:string[]}){
  <p>{departments.find(d=>d.id===p.category)?.name}</p>
  <p>{p.blurb}</p>
  <p>Dimensions · Not confirmed</p><p>Availability · Not confirmed</p>
- <Actions id={p.slug}/>
+ {p.options.length ? <Link className="btn yellow-btn" href={"/products/"+p.slug+"#finishes"}>Choose options ↗</Link> : <Actions id={p.slug}/>}
  </article>)}</div>}
  </main>
 }

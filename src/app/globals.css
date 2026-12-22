@@ -197,3 +197,12 @@ h1,h2{overflow-wrap:anywhere}
 .product-image.black .showroom-print { box-shadow:4px 5px 0 var(--yellow) }
 .product-index {background:var(--ink); color:var(--cream); padding:4px 8px}
 .detail-art .showroom-print {height:auto;aspect-ratio:4/3}
+
+#finishes {margin-top:20px;min-width:0;scroll-margin-top:120px}
+#finishes legend {font:24px Anton,sans-serif;text-transform:uppercase}
+.finish-options {display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 8px}
+.finish-options label {display:flex;align-items:center;gap:7px;padding:8px 10px;min-height:48px;cursor:pointer;background:var(--cream);border:2px solid var(--ink);font-size:14px;font-weight:bold}
+.finish-options label:has(:checked) {background:var(--yellow);box-shadow:3px 3px var(--ink)}
+.finish-options input {accent-color:var(--ink);width:16px;height:16px}
+.finish-options span {width:21px;height:21px;border:2px solid var(--ink);border-radius:50%}
+.line>a {overflow-wrap:anywhere;max-width:100%}

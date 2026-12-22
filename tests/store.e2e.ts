@@ -61,3 +61,31 @@ test("Sports display at 320 with a working illustration",async({page})=>{
  expect((await page.request.get("/demo/jersey-shadowbox-frame.svg")).ok()).toBe(true);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });
+for(const width of [320,1440]){
+ test("Finish selection survives saved items and separate cart lines "+width,async({page})=>{
+  await page.setViewportSize({width,height:860});
+  await page.goto("/shop?q=hushmere");
+  await page.getByText("Choose options").click();
+  const walnut=page.getByRole("radio",{name:"Walnut"});
+  const black=page.getByRole("radio",{name:"Black"});
+  await expect(walnut).toBeChecked();
+  await page.getByRole("button",{name:"Add to cart"}).click();
+  await walnut.press("ArrowRight");
+  await expect(black).toBeFocused();
+  await expect(page).toHaveURL(/finish=Black/);
+  await page.reload();
+  await expect(black).toBeChecked();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  await page.getByRole("button",{name:/♡ Save/}).click();
+  await page.getByText("Saved (1)").click();
+  await page.getByRole("button",{name:"Add to cart"}).click();
+  await page.getByText("Cart (2)").click();
+  await expect(page.locator("h1")).toHaveText("Your cart");
+  await page.reload();
+  await expect(page.locator("article")).toHaveCount(2);
+  await page.getByRole("button",{name:/Increase .*Black/}).click();
+  await expect(page.locator(".summary")).toContainText("Demo $2,070.00");
+  await page.getByRole("link",{name:/Turntable · Black/}).click();
+  await expect(black).toBeChecked();
+ });
+}

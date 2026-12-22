@@ -236,3 +236,9 @@ Typecheck, lint, production build, Vitest 20/20 and Chromium 13/13 passed locall
 Imported 24 prototype titles, slugs, summaries, USD cents, tags, finish names and recolored SVG drawings. Kept the original eight demo concepts to preserve saved items, product URLs and planner fixtures. Added lighting, sports display and planning departments. All variants of each imported item share a price. Finishes are searchable and displayed but cannot yet be selected in the cart. New listings are budget-only in the planner. Checkout remains off in demo mode.
 
 Local typecheck, lint, production build, Vitest 21/21 and Chromium 14/14 passed with no skips. Includes the jersey frame journey at 320px. No live Shopify, other browsers or full WCAG audit in this pass.
+
+## Demo finish selection · 2026-12-22 · after 888d87f
+
+Added felt, upholstery, finish and color swatches on four product pages. Cards and comparison link to the picker. The finish travels in the URL, saved list and cart. Original slug-only entries map to the first option in prototype order. Keep that order stable. Swatches are illustrative and product drawings stay unchanged. Shopify selection remains separate.
+
+Local typecheck, lint, production build, 22/22 Vitest and 16/16 Chromium journeys passed. No skips. Two initial browser failures came from reloading before cart navigation completed. Both passed after waiting for the cart heading. Tests cover keyboard focus, reloading, separate quantities and saved links at 320 and 1440. Other engines, live commerce and full accessibility review were outside this pass.
