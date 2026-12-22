@@ -7,6 +7,7 @@ export const site = {
   locale: "en-US",
   currency: "USD",
   navigation: [
+    { label: "Build My Space", href: "/build-my-space" },
     { label: "The Emporium", href: "/shop" },
     { label: "Rooms", href: "/rooms" },
     { label: "Collections", href: "/collections" },
