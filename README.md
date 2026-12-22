@@ -4,8 +4,8 @@ A home entertainment and leisure store: games-room tables, arcade cabinets, home
 listening gear, bar furniture, lighting, fan-room display, gifts, and a room-planning tool.
 *For the fine art of staying in.*
 
-During design the store ran under the working name **Odd Hours Society**, so the prototype and docs
-in this repo still use that name.
+During design the store ran under the working name **Odd Hours Society**. The prototype now uses
+Bad Habits & Co; the build docs mention the old name only as history.
 
 ## What's here
 

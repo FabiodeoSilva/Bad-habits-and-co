@@ -1,4 +1,4 @@
-# Odd Hours Society (working name) — webstore
+# Bad Habits & Co — webstore (built under the working name Odd Hours Society)
 
 A responsive home-entertainment store built on Next.js 16 (App Router), React 19, TypeScript (strict),
 Tailwind CSS 4 and zod. It runs in **demo mode** with 24 fictional products until Shopify credentials are
