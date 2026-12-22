@@ -1,0 +1,16 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { products } from "@/lib/catalog";
+export function generateStaticParams(){ return products.map(p=>({slug:p.slug})); }
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;return {title:products.find(p=>p.slug===slug)?.title??"Not found"};}
+export default async function ProductPage({params}:{params:Promise<{slug:string}>}) {
+  const {slug}=await params; const product=products.find(p=>p.slug===slug);
+  if(!product) notFound();
+  return <main id="main" className="wrap detail-page"><nav aria-label="Breadcrumb" className="breadcrumb"><Link href="/">Home</Link> / <Link href="/shop">The Emporium</Link> / <span aria-current="page">{product.title}</span></nav>
+    <div className="detail-grid"><div className={"product-image detail-art "+product.color} role="img" aria-label={"Typographic placeholder for "+product.title}><span className="corner-star" aria-hidden="true">✳</span><span className="motif" aria-hidden="true">{product.motif}</span><span className="product-index">ILLUSTRATION ONLY</span></div>
+    <div className="detail-info"><span className="eyebrow">{product.eyebrow}</span><h1>{product.title}</h1><p>{product.blurb}</p>
+    <div className="specs"><strong>DEMO ITEM · NOT FOR SALE</strong><p>Price: Not confirmed</p><p>Dimensions: Not confirmed</p><p>Availability: Not confirmed</p><p>Shipping: Not confirmed</p></div>
+    <button className="btn dark-btn" disabled>CHECKOUT UNAVAILABLE IN DEMO</button><p className="demo-note">No verified Shopify product data or payment collection.</p><Link className="underlink" href="/shop">← BACK TO THE EMPORIUM</Link></div></div>
+  </main>;
+}
