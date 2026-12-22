@@ -8,9 +8,9 @@ export const site = {
   currency: "USD",
   navigation: [
     { label: "The Emporium", href: "/shop" },
-    { label: "Games", href: "/shop?category=games" },
-    { label: "Arcade", href: "/shop?category=arcade" },
-    { label: "Cinema", href: "/shop?category=cinema" },
-    { label: "Oddities", href: "/shop?category=oddities" },
+    { label: "Rooms", href: "/rooms" },
+    { label: "Collections", href: "/collections" },
+    { label: "Compare", href: "/compare" },
+    { label: "Gift finder", href: "/gift-finder" },
   ],
 } as const;

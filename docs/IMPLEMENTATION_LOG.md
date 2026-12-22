@@ -212,3 +212,9 @@ Local Node 24 checks ran with npm install. Typecheck and lint reported no errors
 Added /cart and /saved, card and detail actions, quantity limits and integer-cent subtotals. The eight example prices are editorial demo fixtures. No Shopify requests or checkout. Device storage contains IDs and quantities only. Removal moves focus to the list heading. The earlier 768px CI search failure submitted before department navigation completed. The test now waits for the selected department before submitting.
 
 Local npm run typecheck, npm run lint and npm run build passed. npm test passed 7/7. npm run test:e2e passed 6/6 on Chromium via PLAYWRIGHT_CHROME_PATH (zero skipped across both suites). Search ran at 320/390/768/1440, cart and saved at 320/1440. Other browsers, full accessibility audit and live Shopify were not tested. The catalog is still a subset of the prototype and has no variant selector.
+
+## Discovery · 2026-12-22 · after 547add3
+
+Added six themed rooms based on the current departments, three curated collections, /compare?ids= with up to four known products, and /gift-finder. Whole-dollar budget caps exclude higher-priced items. Room and interest matches rank first with price breaking ties. These are new groupings of the eight demo items. No verified dimensions, live prices or checkout.
+
+Typecheck, lint and production build passed locally. Vitest 10/10. Initial browser runs exposed ambiguous selectors and clicks before route transitions finished. Scoped the status assertion and waited for destination headings. Chromium Playwright ran 10 tests twice, 20/20 passed, zero skipped. Discovery at 320 and 1440 covers room to product, comparison reload and history, collections and gift reset. Firefox, WebKit, WCAG audit and live integration not run. Planner deferred to next slice.

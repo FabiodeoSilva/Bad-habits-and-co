@@ -32,6 +32,7 @@ for(const width of [320,1440]){
  await expect(button(/♥ Saved/)).toBeFocused();
  await page.reload();
  await page.getByRole("link",{name:"Saved (1)"}).click();
+ await expect(page.locator("h1")).toHaveText("Saved items");
  await button(/Add to cart/i).click();
  await expect(button(/Add another/i)).toBeFocused();
  await button(/♥ Saved/).click();

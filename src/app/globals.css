@@ -174,3 +174,16 @@ h1,h2{overflow-wrap:anywhere}
 .summary{border-top:2px solid;padding-block:24px;font-weight:bold}
 .summary p{margin-bottom:16px}
 @media(max-width:950px){.header nav{order:3;flex-basis:100%;justify-content:center}.header-inner{padding-block:12px;gap:8px}}
+.exhibit{height:auto;min-height:340px}
+.exhibit .department-mark{position:static;font-size:108px}
+.shopping h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.feature{border:2px solid var(--ink);padding:5%;margin-bottom:30px;display:flow-root}
+.feature span{float:right;font: min(15vw,140px)/1 Anton,sans-serif;transform:rotate(12deg)}
+.picker,.choices{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:30px 0}
+.picker label{display:grid;font-weight:bold;gap:6px;min-width:0}
+.picker input,.picker select{min-height:52px;background:white;padding:8px;border:2px solid;width:100%;min-width:0}
+.reason{font-weight:bold;margin-block:16px}
+.match{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px;margin-top:24px}
+.match article{display:grid;grid-template-rows:subgrid;grid-row:span 7;border:2px solid;padding:16px;border-top:10px solid var(--red)}
+.match h2 a{display:block;min-height:44px}
+.purchase .underlink{display:inline-flex;height:auto}
