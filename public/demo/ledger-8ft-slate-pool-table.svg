@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of an eight-foot pool table with turned legs and six drop pockets</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 250 L650 250 L700 330 L100 330 Z" fill="#b71919" fill-opacity=".85"/>
+    <path d="M150 250 L650 250 L700 330 L100 330 Z"/>
+    <rect x="96" y="330" width="608" height="34" rx="4"/>
+    <path d="M140 364 l-10 140 h36 l6 -140 M660 364 l10 140 h-36 l-6 -140 M390 364 v120 h20 v-120"/>
+    <circle cx="150" cy="250" r="11" fill="#11171D"/><circle cx="400" cy="248" r="11" fill="#11171D"/><circle cx="650" cy="250" r="11" fill="#11171D"/><circle cx="100" cy="330" r="11" fill="#11171D"/><circle cx="400" cy="332" r="11" fill="#11171D"/><circle cx="700" cy="330" r="11" fill="#11171D"/>
+    <circle cx="300" cy="292" r="10" fill="#FAF7F0"/><circle cx="470" cy="300" r="10" fill="#f4c52d"/><circle cx="490" cy="284" r="10" fill="#b71919"/>
+    <path d="M520 210 L760 120" stroke-width="7"/></g>
+</svg>

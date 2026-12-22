@@ -187,3 +187,13 @@ h1,h2{overflow-wrap:anywhere}
 .match article{display:grid;grid-template-rows:subgrid;grid-row:span 7;border:2px solid;padding:16px;border-top:10px solid var(--red)}
 .match h2 a{display:block;min-height:44px}
 .purchase .underlink{display:inline-flex;height:auto}
+
+.showroom-print {
+  width:82%; height:86%; background:var(--cream) center / contain no-repeat;
+  border:2px solid var(--ink); border-radius:50%;
+  box-shadow:4px 5px 0 var(--ink); transform:rotate(-4deg);
+}
+.product-card:nth-child(even) .showroom-print { transform:rotate(4deg) }
+.product-image.black .showroom-print { box-shadow:4px 5px 0 var(--yellow) }
+.product-index {background:var(--ink); color:var(--cream); padding:4px 8px}
+.detail-art .showroom-print {height:auto;aspect-ratio:4/3}

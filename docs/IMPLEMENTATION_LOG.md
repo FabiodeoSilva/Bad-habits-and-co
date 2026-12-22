@@ -230,3 +230,9 @@ Local typecheck, lint, production build, 15/15 Vitest and 12/12 Playwright Chrom
 Added opt-in /store and /account, server-side variant and price verification, cartCreate and a restricted HTTPS redirect. Demo cart and saved items remain local. Shopify hosts sign-in without a local customer session.
 
 Typecheck, lint, production build, Vitest 20/20 and Chromium 13/13 passed locally. Zero skipped. Validated both operations against the 2026-10 Storefront schema. Shopify responses were mocked. No live store, hosted sign-in, checkout, other browsers or full accessibility audit tested.
+
+## Illustrated catalog · 2026-12-22 · after 44c6db2
+
+Imported 24 prototype titles, slugs, summaries, USD cents, tags, finish names and recolored SVG drawings. Kept the original eight demo concepts to preserve saved items, product URLs and planner fixtures. Added lighting, sports display and planning departments. All variants of each imported item share a price. Finishes are searchable and displayed but cannot yet be selected in the cart. New listings are budget-only in the planner. Checkout remains off in demo mode.
+
+Local typecheck, lint, production build, Vitest 21/21 and Chromium 14/14 passed with no skips. Includes the jersey frame journey at 320px. No live Shopify, other browsers or full WCAG audit in this pass.

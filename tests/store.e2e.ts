@@ -16,7 +16,7 @@ for(const width of [320,390,768,1440]){
  await page.getByRole("searchbox").fill("pool");
  await page.getByRole("searchbox").press("Enter");
  await expect(page).toHaveURL(/category=games&q=pool/);
- await expect(page.locator("article")).toHaveCount(1);
+ await expect(page.locator("article")).toHaveCount(2);
  await page.getByRole("link",{name:"View The Pool Table"}).click();
  await expect(page.getByRole("button",{name:/checkout/i})).toBeDisabled();
  await check();
@@ -52,3 +52,12 @@ for(const width of [320,1440]){
  await expect(page.locator("main")).toContainText("cart is empty");
  });
 }
+test("Sports display at 320 with a working illustration",async({page})=>{
+ await page.setViewportSize({width:320,height:820});
+ await page.goto("/shop?category=sports&q=jersey");
+ await page.getByRole("link",{name:"View Jersey Shadowbox Frame"}).click();
+ await expect(page.locator("h1")).toHaveText("Jersey Shadowbox Frame");
+ await expect(page.locator(".showroom-print")).toBeVisible();
+ expect((await page.request.get("/demo/jersey-shadowbox-frame.svg")).ok()).toBe(true);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});

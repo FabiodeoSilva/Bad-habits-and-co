@@ -5,7 +5,7 @@ for(const width of [320,1440]){
   const check=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   await page.goto("/rooms");
   await page.getByText("The Game Hall").click();
-  await expect(page.locator("article")).toHaveCount(2);
+  await expect(page.locator("article")).toHaveCount(8);
   await check();
   await page.getByRole("link",{name:"View The Pool Table"}).click();
   await expect(page.locator("h1")).toHaveText("The Pool Table");

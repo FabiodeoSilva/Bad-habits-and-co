@@ -2,7 +2,7 @@ import {departments, products} from "./catalog";
 
 export const rooms = departments.map((d,i)=>({
   id:d.id, mark:d.mark, line:d.line,
-  name:["The Game Hall","The Arcade Annex","The Picture Palace","The Listening Lounge","The Social Parlor","The Curiosity Cabinet"][i],
+  name:["The Game Hall","The Arcade Annex","The Picture Palace","The Listening Lounge","The Social Parlor","The Curiosity Cabinet","The Light Booth","The Hall of Fame","The Drawing Office"][i],
   items:products.filter(p=>p.category===d.id)
 }));
 export const collections = [
@@ -17,13 +17,13 @@ export function selections(ids:string){
 export const interests = ["Competition","Movie nights","Hosting","Music"];
 const tags:Record<string,string[]> = {
   games:["Competition"], arcade:["Competition"], cinema:["Movie nights"],
-  audio:["Music"], bar:["Hosting"], oddities:["Competition"],
+  audio:["Music"], bar:["Hosting"], oddities:["Competition"], lighting:["Hosting"], sports:["Competition"], planning:[], 
 };
 export function gifts(max:number,room:string,interest:string){
   return products.filter(p=>p.priceCents<=max).map(product=>{
     const reasons=[];
     if(product.category===room) reasons.push("Matches your room");
-    if(tags[product.category].includes(interest)) reasons.push("Good for "+interest.toLowerCase());
+    if(product.slug==="pocket-matinee-gift-box" ? interest==="Movie nights" : tags[product.category].includes(interest)) reasons.push("Good for "+interest.toLowerCase());
     return {product,reasons};
   }).sort((a,b)=>b.reasons.length-a.reasons.length||a.product.priceCents-b.product.priceCents).slice(0,3);
 }

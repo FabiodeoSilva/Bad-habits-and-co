@@ -19,7 +19,7 @@ export default function Home() {
     <section className="section" id="departments"><div className="wrap"><span className="eyebrow">01 / PICK YOUR POISON</span><div className="section-title"><h2>A FEW GOOD<br/><em>{site.heading}</em></h2><p>No sensible purchases required.</p></div>
       <div className="department-grid">{departments.map((d,i)=><Link key={d.id} href={"/rooms/"+d.id} className={"department dep-"+(i%3)}><span className="eyebrow">0{i+1} / DEPARTMENT</span><span className="department-mark" aria-hidden="true">{d.mark}</span><div className="department-caption"><h3>{d.name}</h3><p>{d.line}</p><b>↗</b></div></Link>)}</div></div></section>
     <section className="section spotlight"><div className="wrap"><span className="eyebrow">02 / EXCELLENT DISTRACTIONS</span><div className="section-title"><h2>CURRENTLY<br/><em>CAUSING TROUBLE.</em></h2><Link className="underlink" href="/shop">SEE THE LOT ↗</Link></div>
-      <div className="product-grid">{products.slice(0,4).map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div>
+      <div className="product-grid">{products.filter(p=>["ledger-8ft-slate-pool-table","lanternfish-upright-arcade","velvet-row-recliner-pair","hushmere-turntable"].includes(p.slug)).map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div>
       <p className="demo-note">DEMO ONLY: These are illustrative concepts, not purchasable listings.</p></div></section>
     <section className="closing"><div className="wrap closing-grid"><span aria-hidden="true">✳</span><div><span className="eyebrow">A FRIENDLY REMINDER</span><h2>GROWING UP IS MANDATORY.<br/><em>GETTING BORING IS NOT.</em></h2><Link href="/shop" className="btn dark-btn">FIND SOMETHING FUN ↗</Link></div></div></section>
   </main>;
