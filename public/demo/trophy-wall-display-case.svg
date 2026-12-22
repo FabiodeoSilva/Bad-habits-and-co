@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a tall glass-fronted display case with adjustable shelves</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="230" y="70" width="340" height="440" rx="6" fill="#b71919" fill-opacity=".12"/>
+    <rect x="230" y="70" width="340" height="440" rx="6"/>
+    <path d="M230 82 H570" stroke="#f4c52d" stroke-width="6"/>
+    <path d="M250 160 H550 M250 250 H550 M250 340 H550 M250 430 H550"/>
+    <path d="M300 160 v-30 h30 v30 M290 120 q25 30 50 0" /><circle cx="440" cy="225" r="22"/><path d="M380 340 v-40 h40 v40"/>
+    <path d="M540 280 v40" stroke-width="6"/></g>
+</svg>

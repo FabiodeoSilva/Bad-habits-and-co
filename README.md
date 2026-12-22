@@ -18,9 +18,9 @@ Bad Habits & Co; the build docs mention the old name only as history.
 
 ## Status
 
-The Next.js source (components, planner, tests and commit history) is not in this repo: it was lost
-with the workspace it was built in before it was pushed. The prototype is the most complete copy of
-the design and behaviour; the docs describe the architecture for a rebuild.
+The Next.js App Router implementation lives in src/. The default storefront uses demo data. See docs/IMPLEMENTATION_LOG.md for current coverage and docs/SHOPIFY_SETUP.md for optional hosted commerce. Earlier build notes are historical.
+
+Run npm ci, then npm run dev. Verify with npm run typecheck, npm run lint, npm test, npm run build and npm run test:e2e after installing Chromium with npx playwright install chromium.
 
 ## Before launch
 

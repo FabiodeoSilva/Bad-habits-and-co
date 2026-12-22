@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a gift box with a ribbon, holding a blanket, two cups and a small tin</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="190" y="230" width="420" height="230" rx="6" fill="#b71919" fill-opacity=".18"/>
+    <rect x="190" y="230" width="420" height="230" rx="6"/>
+    <path d="M170 200 H630 V240 H170 Z"/>
+    <path d="M400 200 V460" stroke="#b71919" stroke-width="10"/>
+    <path d="M400 200 q-70 -70 -100 -20 q30 30 100 20 q70 -70 100 -20 q-30 30 -100 20" stroke="#b71919" stroke-width="6"/></g>
+</svg>

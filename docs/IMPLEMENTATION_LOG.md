@@ -200,3 +200,70 @@ Field data after launch is what counts. Reports: `reports/lighthouse/*.report.ht
 See the final report in the conversation and `README.md` for the full tree. Scaffold files kept: `AGENTS.md`,
 `eslint.config.mjs`, `tsconfig.json`, `favicon.ico`. Removed scaffold demo content: `src/app/page.tsx` and the default
 `public/*.svg` icons (replaced by the store).
+
+## Rebuild · 2026-12-22 · PR #1 after a36fb95
+
+Fixed JSX lint errors, moved repeated identity text into site config, installed local Anton, improved narrow layouts and made demo status persistent. Pinned Next 16.5.3 and committed npm lockfile. CI now uses npm ci and tests the production server.
+
+Local Node 24 checks ran with npm install. Typecheck and lint reported no errors. Vitest passed 4/4 and next build succeeded. Initial browser startup failed on network interface discovery and a missing system binary. Binding to loopback and using a separate Chromium binary via PLAYWRIGHT_CHROME_PATH resolved both. Playwright passed 4/4, zero skipped, across 320, 390, 768 and 1440 px for home, shop, filtering, search, detail, overflow and disabled checkout. Firefox, WebKit, full WCAG audit and live Shopify were not run. This entry supersedes historical results for the current foundation only.
+
+## Shopping slice · 2026-12-22 · after 79d8b75
+
+Added /cart and /saved, card and detail actions, quantity limits and integer-cent subtotals. The eight example prices are editorial demo fixtures. No Shopify requests or checkout. Device storage contains IDs and quantities only. Removal moves focus to the list heading. The earlier 768px CI search failure submitted before department navigation completed. The test now waits for the selected department before submitting.
+
+Local npm run typecheck, npm run lint and npm run build passed. npm test passed 7/7. npm run test:e2e passed 6/6 on Chromium via PLAYWRIGHT_CHROME_PATH (zero skipped across both suites). Search ran at 320/390/768/1440, cart and saved at 320/1440. Other browsers, full accessibility audit and live Shopify were not tested. The catalog is still a subset of the prototype and has no variant selector.
+
+## Discovery · 2026-12-22 · after 547add3
+
+Added six themed rooms based on the current departments, three curated collections, /compare?ids= with up to four known products, and /gift-finder. Whole-dollar budget caps exclude higher-priced items. Room and interest matches rank first with price breaking ties. These are new groupings of the eight demo items. No verified dimensions, live prices or checkout.
+
+Typecheck, lint and production build passed locally. Vitest 10/10. Initial browser runs exposed ambiguous selectors and clicks before route transitions finished. Scoped the status assertion and waited for destination headings. Chromium Playwright ran 10 tests twice, 20/20 passed, zero skipped. Discovery at 320 and 1440 covers room to product, comparison reload and history, collections and gift reset. Firefox, WebKit, WCAG audit and live integration not run. Planner deferred to next slice.
+
+## Build My Space · 2026-12-22 · after dddfc0f
+
+Added /build-my-space, product fit links, scaled SVG, room and ceiling inputs in feet rounded to inches, manual inch offsets, rotation, automatic placement, URL restoration and integer-cent budget totals. Pool table, arcade cabinet, popcorn machine and bar cart use illustrative dimensions and symmetric clearance fixtures only. Other products are budget-only. One of each product per plan. Rectangular checks reserve separate clearance areas. Auto-placement tries edges in both orientations without rearranging other pieces. Failure is not proof no arrangement exists. No doors, obstructions or delivery checks.
+
+Local typecheck, lint, production build, 15/15 Vitest and 12/12 Playwright Chromium passed, zero skipped. Planner journeys at 320 and 1440 cover budget, rotation, conflicts, placement, unknown dimensions, link reload and clearing. Build, lint and 12 browser tests passed again after refining the SVG border. Other browsers, full accessibility audit and live Shopify were not run.
+
+## Shopify handoff · 2026-12-22 · after 7645047
+
+Added opt-in /store and /account, server-side variant and price verification, cartCreate and a restricted HTTPS redirect. Demo cart and saved items remain local. Shopify hosts sign-in without a local customer session.
+
+Typecheck, lint, production build, Vitest 20/20 and Chromium 13/13 passed locally. Zero skipped. Validated both operations against the 2026-10 Storefront schema. Shopify responses were mocked. No live store, hosted sign-in, checkout, other browsers or full accessibility audit tested.
+
+## Illustrated catalog · 2026-12-22 · after 44c6db2
+
+Imported 24 prototype titles, slugs, summaries, USD cents, tags, finish names and recolored SVG drawings. Kept the original eight demo concepts to preserve saved items, product URLs and planner fixtures. Added lighting, sports display and planning departments. All variants of each imported item share a price. Finishes are searchable and displayed but cannot yet be selected in the cart. New listings are budget-only in the planner. Checkout remains off in demo mode.
+
+Local typecheck, lint, production build, Vitest 21/21 and Chromium 14/14 passed with no skips. Includes the jersey frame journey at 320px. No live Shopify, other browsers or full WCAG audit in this pass.
+
+## Demo finish selection · 2026-12-22 · after 888d87f
+
+Added felt, upholstery, finish and color swatches on four product pages. Cards and comparison link to the picker. The finish travels in the URL, saved list and cart. Original slug-only entries map to the first option in prototype order. Keep that order stable. Swatches are illustrative and product drawings stay unchanged. Shopify selection remains separate.
+
+Local typecheck, lint, production build, 22/22 Vitest and 16/16 Chromium journeys passed. No skips. Two initial browser failures came from reloading before cart navigation completed. Both passed after waiting for the cart heading. Tests cover keyboard focus, reloading, separate quantities and saved links at 320 and 1440. Other engines, live commerce and full accessibility review were outside this pass.
+
+## Review of c6099be · 2026-12-22
+
+Review only. No application changes. Production build, typecheck, lint, 22/22 unit tests and 16/16 Chromium journeys passed locally with zero skips. A separate production Chromium crawl of 55 linked routes at 320px with reduced motion found no document-level horizontal overflow. This does not establish WCAG conformance. Other browsers, live Shopify, deployment and a full accessibility audit were not tested.
+
+### Reproduced outside the passing suite
+
+1. High priority. In Build My Space add the first nine products and reload. The editor accepted Demo $10,459.85 and the decoder returned an invalid link and empty plan. The editor has no limit and the schema caps items at eight. Share one limit, support recovery for existing over-limit links and test reload at both boundaries.
+2. High priority. Open /shop with a q value of 119 ASCII letters followed by 🎱. Production returned HTTP 500. Slicing at 120 UTF-16 units left half the character for encodeURIComponent. Truncate at a complete character boundary and test category links.
+3. Keyboard. Submit chess from the search field under Games. After the results load focus is on BODY. Restore focus and announce the result count. An invalid category also shows all products with no active filter. Normalize the category before rendering the form and navigation.
+4. Performance. At 320px /shop requested all 24 SVGs before scrolling. The files total about 22 KB before compression. Measure before prioritizing lazy loading. Prefer native lazy loading for larger future artwork.
+
+### Code review and launch gaps
+
+- The catalog mixes 24 imported listings and eight concept items. Only four concept items have planner geometry. The prototype contains 22 sample dimension records. Map only applicable geometry, preserve unverified labels and avoid implying a fit check for budget-only items. Three custom collections differ from the five prototype collections.
+- The Shopify view is a separate first page of 24 products and ten variants per product. A checkout failure redirects to a fresh selection, discarding quantities. The client allows more than 100 distinct selections but the server rejects them. Preserve choices for review without resubmitting changed prices. Test against a development store before launch. Hosted sign-in creates no storefront session.
+- Keep noindex for the demo. Define a production indexing policy before launch. Update README status and separate historical setup guidance. Centralize remaining promotional copy in site config. Avoid duplicating the complete CI suite on both branch push and PR unless intentional.
+
+## Audit fixes · 2026-12-22 · after 85fc85d
+
+Plans accept one of each catalog item, including old links with nine or more distinct items. Only products with sample geometry advertise a fit check. Shop navigation uses Next Form with scroll preservation and a live result count. Invalid departments reset to Everything and UTF-16 truncation drops a split surrogate. Lazy product art reduced initial SVG requests from 24 to 4 on a 320 × 780 Chromium viewport. Updated README status and moved more promotional strings to site config.
+
+Shopify review restores eligible quantities only from same-tab session storage after failure. Client and server cap selections at 100 distinct options. Set STOREFRONT_ORIGIN to the browser-facing origin where the internal server URL differs. An isolated mock production server reproduced the origin mismatch, then verified rejection of unrelated origins and a price change from $10 to $12 retaining three units, with a new $36 subtotal for review.
+
+Local typecheck, lint, build, 25/25 Vitest and 19/19 Chromium journeys passed with no skips. No live Shopify, deployment, other browsers or full accessibility audit. Sample geometry still covers four products. This pass addresses defects without replacing the separate Shopify selection or changing account architecture.

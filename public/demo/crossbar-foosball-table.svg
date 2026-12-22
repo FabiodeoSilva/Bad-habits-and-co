@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a foosball table with eight rods and bead scorers</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="190" y="200" width="420" height="190" rx="8" fill="#b71919" fill-opacity=".2"/>
+    <rect x="190" y="200" width="420" height="190" rx="8"/>
+    <path d="M240 170 V420"/><rect x="232" y="270" width="16" height="34" rx="6" fill="#11171D"/><path d="M300 170 V420"/><rect x="292" y="270" width="16" height="34" rx="6" fill="#11171D"/><path d="M360 170 V420"/><rect x="352" y="270" width="16" height="34" rx="6" fill="#11171D"/><path d="M440 170 V420"/><rect x="432" y="290" width="16" height="34" rx="6" fill="#f4c52d"/><path d="M500 170 V420"/><rect x="492" y="290" width="16" height="34" rx="6" fill="#f4c52d"/><path d="M560 170 V420"/><rect x="552" y="290" width="16" height="34" rx="6" fill="#f4c52d"/>
+    <path d="M220 390 l-20 110 M580 390 l20 110 M300 390 l-6 110 M500 390 l6 110"/>
+    <circle cx="400" cy="300" r="9" fill="#FAF7F0"/></g>
+</svg>

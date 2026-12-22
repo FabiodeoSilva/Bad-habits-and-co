@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a chessboard with a row of pieces and a storage drawer</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 340 L400 250 L650 340 L400 430 Z" fill="#b71919" fill-opacity=".18"/>
+    <path d="M150 340 L400 250 L650 340 L400 430 Z"/>
+    <path d="M150 340 v40 L400 470 L650 380 v-40 M400 430 v40"/>
+    <path d="M286 290 h28 l-6 -26 q10 -16 0 -30 h-16 q-10 14 0 30 Z" fill="#FAF7F0"/><path d="M346 270 h28 l-6 -26 q10 -16 0 -30 h-16 q-10 14 0 30 Z" fill="#11171D"/><path d="M446 290 h28 l-6 -26 q10 -16 0 -30 h-16 q-10 14 0 30 Z" fill="#FAF7F0"/><path d="M506 310 h28 l-6 -26 q10 -16 0 -30 h-16 q-10 14 0 30 Z" fill="#11171D"/>
+    <circle cx="460" cy="226" r="6" fill="#f4c52d"/></g>
+</svg>
