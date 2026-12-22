@@ -1,10 +1,11 @@
+import "@fontsource/anton/latin-400.css";
 import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { site } from "@/config/site";
 import "./globals.css";
 export const metadata: Metadata = {
-  title: {default:site.name,template:"%s | Bad Habits & Co."},
+  title: {default:site.name,template:"%s | "+site.name},
   description:site.description,
   robots:{index:false,follow:false},
 };

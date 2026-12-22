@@ -9,7 +9,7 @@ export default async function Shop({ searchParams }: { searchParams: Promise<Que
   const q = typeof params.q === "string" ? params.q.slice(0,120) : "";
   const category = typeof params.category === "string" ? params.category : "";
   const matches = filterProducts(products,q,category);
-  return <main id="main" className="wrap shop-page"><section className="shop-banner"><span className="eyebrow">THE DEPARTMENT OF EXCELLENT DISTRACTIONS</span><h1>THE <em>EMPORIUM.</em></h1><p>A showcase of things you probably don't need. Yet.</p></section>
+  return <main id="main" className="wrap shop-page"><section className="shop-banner"><span className="eyebrow">THE DEPARTMENT OF EXCELLENT DISTRACTIONS</span><h1>THE <em>EMPORIUM.</em></h1><p>A showcase of things you probably don’t need. Yet.</p></section>
     <form action="/shop" method="get" role="search" className="search-form"><label htmlFor="product-search">Find your next bad habit</label><div className="search-row">
       {category && <input type="hidden" name="category" value={category}/>}
       <input id="product-search" name="q" type="search" defaultValue={q} maxLength={120} placeholder="Pool table, arcade, popcorn…"/><button type="submit">SEARCH ↗</button></div></form>

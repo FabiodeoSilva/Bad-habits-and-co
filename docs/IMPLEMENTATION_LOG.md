@@ -200,3 +200,9 @@ Field data after launch is what counts. Reports: `reports/lighthouse/*.report.ht
 See the final report in the conversation and `README.md` for the full tree. Scaffold files kept: `AGENTS.md`,
 `eslint.config.mjs`, `tsconfig.json`, `favicon.ico`. Removed scaffold demo content: `src/app/page.tsx` and the default
 `public/*.svg` icons (replaced by the store).
+
+## Rebuild · 2026-12-22 · PR #1 after a36fb95
+
+Fixed JSX lint errors, moved repeated identity text into site config, installed local Anton, improved narrow layouts and made demo status persistent. Pinned Next 16.5.3 and committed npm lockfile. CI now uses npm ci and tests the production server.
+
+Local Node 24 checks ran with npm install. Typecheck and lint reported no errors. Vitest passed 4/4 and next build succeeded. Initial browser startup failed on network interface discovery and a missing system binary. Binding to loopback and using a separate Chromium binary via PLAYWRIGHT_CHROME_PATH resolved both. Playwright passed 4/4, zero skipped, across 320, 390, 768 and 1440 px for home, shop, filtering, search, detail, overflow and disabled checkout. Firefox, WebKit, full WCAG audit and live Shopify were not run. This entry supersedes historical results for the current foundation only.
