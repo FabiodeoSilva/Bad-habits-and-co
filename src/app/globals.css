@@ -159,3 +159,18 @@ h1,h2{overflow-wrap:anywhere}
 .shop-banner h1,.detail-info h1,.section h2,.closing h2{font-size:min(12vw,65px)}
 .hero-circle{max-width:320px;right:50%;transform:translateX(50%)}
 }
+.tools,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tools a,.tools button{display:inline-flex;justify-content:center;align-items:center;min-width:44px;min-height:44px;padding:8px 12px;border:2px solid var(--ink);font-weight:800;font-size:14px;cursor:pointer}
+.tools a:last-of-type,.tools [aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.tools [aria-disabled=true]{cursor:default;opacity:.65}
+.product-card{display:flex;flex-direction:column}
+.product-card a{height:auto;flex:1}
+.purchase{padding:0 20px 22px}
+.purchase .tools,.specs .tools{margin-block:12px}
+.shopping{padding-block:50px;min-height:55vh}
+.shopping h1{font-size:clamp(44px,7vw,88px);margin-bottom:32px}
+.line{border-top:2px solid;padding-block:20px;justify-content:space-between}
+.line>a{font:26px Anton,sans-serif;min-height:44px}
+.summary{border-top:2px solid;padding-block:24px;font-weight:bold}
+.summary p{margin-bottom:16px}
+@media(max-width:950px){.header nav{order:3;flex-basis:100%;justify-content:center}.header-inner{padding-block:12px;gap:8px}}

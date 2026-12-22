@@ -206,3 +206,9 @@ See the final report in the conversation and `README.md` for the full tree. Scaf
 Fixed JSX lint errors, moved repeated identity text into site config, installed local Anton, improved narrow layouts and made demo status persistent. Pinned Next 16.5.3 and committed npm lockfile. CI now uses npm ci and tests the production server.
 
 Local Node 24 checks ran with npm install. Typecheck and lint reported no errors. Vitest passed 4/4 and next build succeeded. Initial browser startup failed on network interface discovery and a missing system binary. Binding to loopback and using a separate Chromium binary via PLAYWRIGHT_CHROME_PATH resolved both. Playwright passed 4/4, zero skipped, across 320, 390, 768 and 1440 px for home, shop, filtering, search, detail, overflow and disabled checkout. Firefox, WebKit, full WCAG audit and live Shopify were not run. This entry supersedes historical results for the current foundation only.
+
+## Shopping slice · 2026-12-22 · after 79d8b75
+
+Added /cart and /saved, card and detail actions, quantity limits and integer-cent subtotals. The eight example prices are editorial demo fixtures. No Shopify requests or checkout. Device storage contains IDs and quantities only. Removal moves focus to the list heading. The earlier 768px CI search failure submitted before department navigation completed. The test now waits for the selected department before submitting.
+
+Local npm run typecheck, npm run lint and npm run build passed. npm test passed 7/7. npm run test:e2e passed 6/6 on Chromium via PLAYWRIGHT_CHROME_PATH (zero skipped across both suites). Search ran at 320/390/768/1440, cart and saved at 320/1440. Other browsers, full accessibility audit and live Shopify were not tested. The catalog is still a subset of the prototype and has no variant selector.

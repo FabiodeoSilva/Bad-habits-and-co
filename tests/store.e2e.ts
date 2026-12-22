@@ -12,6 +12,7 @@ for(const width of [320,390,768,1440]){
  await page.getByText("ENTER THE EMPORIUM",{exact:false}).click();
  await check();
  await page.getByRole("navigation",{name:"Departments"}).getByText("Games").click();
+ await expect(page.getByRole("navigation",{name:"Departments"}).getByText("Games")).toHaveAttribute("aria-current","page");
  await page.getByRole("searchbox").fill("pool");
  await page.getByRole("searchbox").press("Enter");
  await expect(page).toHaveURL(/category=games&q=pool/);
@@ -19,5 +20,34 @@ for(const width of [320,390,768,1440]){
  await page.getByRole("link",{name:"View The Pool Table"}).click();
  await expect(page.getByRole("button",{name:/checkout/i})).toBeDisabled();
  await check();
+ });
+}
+
+for(const width of [320,1440]){
+ test("Save, reload and edit the cart at "+width,async({page})=>{
+ await page.setViewportSize({width,height:850});
+ await page.goto("/products/chess-set");
+ const button=(name:RegExp)=>page.getByRole("button",{name});
+ await button(/♡ Save/).click();
+ await expect(button(/♥ Saved/)).toBeFocused();
+ await page.reload();
+ await page.getByRole("link",{name:"Saved (1)"}).click();
+ await button(/Add to cart/i).click();
+ await expect(button(/Add another/i)).toBeFocused();
+ await button(/♥ Saved/).click();
+ await expect(page.locator("h1")).toBeFocused();
+ await page.getByRole("link",{name:"Cart (1)"}).click();
+ await button(/Increase/).press("Enter");
+ await expect(button(/Increase/)).toBeFocused();
+ await expect(page.locator(".summary")).toContainText("Demo $49.90");
+ await page.reload();
+ await expect(page.locator("output")).toHaveText("2");
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+ await button(/Decrease/).click();
+ await expect(page.locator(".summary")).toContainText("Demo $24.95");
+ await expect(button(/checkout/i)).toBeDisabled();
+ await button(/Remove/).click();
+ await expect(page.locator("h1")).toBeFocused();
+ await expect(page.locator("main")).toContainText("cart is empty");
  });
 }

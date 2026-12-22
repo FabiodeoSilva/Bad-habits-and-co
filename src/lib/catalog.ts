@@ -4,18 +4,18 @@ export const productSchema = z.object({
   slug: z.string(), title: z.string(), category: categorySchema,
   eyebrow: z.string(), blurb: z.string(), motif: z.string(),
   color: z.enum(["red", "yellow", "black", "cream"]),
-  priceCents: z.number().int().nonnegative().nullable(), verified: z.boolean(),
+  priceCents: z.number().int().nonnegative(), verified: z.boolean(),
 });
 export type Product = z.infer<typeof productSchema>;
 export const products: Product[] = z.array(productSchema).parse([
-  { slug:"pool-table",title:"The Pool Table",category:"games",eyebrow:"FRIENDSHIP TESTING EQUIPMENT",blurb:"For friendly competition that turns suspiciously competitive.",motif:"8",color:"red",priceCents:null,verified:false },
-  { slug:"arcade-cabinet",title:"The Arcade Cabinet",category:"arcade",eyebrow:"PRODUCTIVITY'S NATURAL ENEMY",blurb:"Just one more game. Famous last words.",motif:"★",color:"yellow",priceCents:null,verified:false },
-  { slug:"popcorn-machine",title:"The Popcorn Machine",category:"cinema",eyebrow:"THEATRICALLY NECESSARY",blurb:"Because a saucepan lacks a sense of occasion.",motif:"POP!",color:"cream",priceCents:null,verified:false },
-  { slug:"record-player",title:"The Record Player",category:"audio",eyebrow:"BEAUTIFULLY INCONVENIENT",blurb:"A delightfully elaborate way to listen to one album.",motif:"33⅓",color:"black",priceCents:null,verified:false },
-  { slug:"dartboard",title:"The Dartboard",category:"games",eyebrow:"AIM LOWER. SCORE HIGHER.",blurb:"The excuse to have friends over writes itself.",motif:"180",color:"yellow",priceCents:null,verified:false },
-  { slug:"bar-cart",title:"The Bar Cart",category:"bar",eyebrow:"THE HOUSE SPECIAL",blurb:"A conveniently mobile excuse to host.",motif:"↗",color:"red",priceCents:null,verified:false },
-  { slug:"chess-set",title:"The Chess Set",category:"oddities",eyebrow:"INTELLECTUAL SHOWBOATING",blurb:"For strategic procrastination.",motif:"♞",color:"cream",priceCents:null,verified:false },
-  { slug:"home-projector",title:"The Home Projector",category:"cinema",eyebrow:"BIG PICTURE THINKING",blurb:"Your living room deserves opening credits.",motif:"▶",color:"black",priceCents:null,verified:false },
+  { slug:"pool-table",title:"The Pool Table",category:"games",eyebrow:"FRIENDSHIP TESTING EQUIPMENT",blurb:"For friendly competition that turns suspiciously competitive.",motif:"8",color:"red",priceCents:349900,verified:false },
+  { slug:"arcade-cabinet",title:"The Arcade Cabinet",category:"arcade",eyebrow:"PRODUCTIVITY'S NATURAL ENEMY",blurb:"Just one more game. Famous last words.",motif:"★",color:"yellow",priceCents:179900,verified:false },
+  { slug:"popcorn-machine",title:"The Popcorn Machine",category:"cinema",eyebrow:"THEATRICALLY NECESSARY",blurb:"Because a saucepan lacks a sense of occasion.",motif:"POP!",color:"cream",priceCents:12995,verified:false },
+  { slug:"record-player",title:"The Record Player",category:"audio",eyebrow:"BEAUTIFULLY INCONVENIENT",blurb:"A delightfully elaborate way to listen to one album.",motif:"33⅓",color:"black",priceCents:29900,verified:false },
+  { slug:"dartboard",title:"The Dartboard",category:"games",eyebrow:"AIM LOWER. SCORE HIGHER.",blurb:"The excuse to have friends over writes itself.",motif:"180",color:"yellow",priceCents:7995,verified:false },
+  { slug:"bar-cart",title:"The Bar Cart",category:"bar",eyebrow:"THE HOUSE SPECIAL",blurb:"A conveniently mobile excuse to host.",motif:"↗",color:"red",priceCents:18900,verified:false },
+  { slug:"chess-set",title:"The Chess Set",category:"oddities",eyebrow:"INTELLECTUAL SHOWBOATING",blurb:"For strategic procrastination.",motif:"♞",color:"cream",priceCents:2495,verified:false },
+  { slug:"home-projector",title:"The Home Projector",category:"cinema",eyebrow:"BIG PICTURE THINKING",blurb:"Your living room deserves opening credits.",motif:"▶",color:"black",priceCents:54900,verified:false },
 ]);
 export const departments = [
   { id:"games",name:"Games",line:"Things are about to get competitive.",mark:"8" },
