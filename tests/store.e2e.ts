@@ -89,3 +89,16 @@ for(const width of [320,1440]){
   await expect(black).toBeChecked();
  });
 }
+
+test("search handles Unicode boundaries, normalizes filters and keeps focus",async({page})=>{
+ const response=await page.goto("/shop?category=invalid&q="+encodeURIComponent("a".repeat(119)+"🎱"));
+ expect(response?.status()).toBe(200);
+ await expect(page.locator(".filters [aria-current]")).toHaveText("Everything");
+ const input=page.getByRole("searchbox");
+ await input.fill("jersey");
+ await input.press("Enter");
+ await expect(page.locator(".result-count")).toContainText("1 DEMO FIND");
+ await expect(input).toBeFocused();
+ await page.getByRole("link",{name:"View Jersey Shadowbox Frame"}).click();
+ await expect(page.getByText("Add to room budget →")).toBeVisible();
+});

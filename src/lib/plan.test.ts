@@ -26,3 +26,9 @@ it("rejects bad plans",()=>{
  expect(decode(JSON.stringify({...start,items:[pool,pool]}))).toBeNull();
  expect(decode(JSON.stringify({...start,width:-1}))).toBeNull();
 });
+
+import {products} from "./catalog";
+it("round trips every distinct catalog item including older plans above eight",()=>{
+ const plan={...start,items:products.map(p=>place(start,p.slug))};
+ expect(decode(JSON.stringify(plan))).toEqual(plan);
+});

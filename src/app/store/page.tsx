@@ -14,7 +14,7 @@ export default async function Store({searchParams}:{searchParams:Promise<{retry?
  {!store?<p>{site.banner}. <Link className="underlink" href="/shop">Browse demo products</Link></p>:<>
  <p>This selection comes directly from Shopify. Your demo cart stays separate.</p>
  {retry&&<p role="alert">Checkout unavailable or items changed. Review current prices and quantities before trying again.</p>}
- {!items?<p>Store unavailable. <Link className="underlink" href="/store">Retry</Link></p>:!items.length?<p>No products available.</p>:<Order items={items} enabled={store.enabled}/>}
+ {!items?<p>Store unavailable. <Link className="underlink" href={retry?"/store?retry=1":"/store"}>Retry</Link></p>:!items.length?<p>No products available.</p>:<Order domain={store.domain} retry={retry==="1"} items={items} enabled={store.enabled}/>}
  </>}
  </main>
 }

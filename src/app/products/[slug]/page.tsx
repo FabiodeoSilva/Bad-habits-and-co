@@ -1,3 +1,4 @@
+import { hasGeometry } from "@/lib/plan";
 import { Suspense } from "react";
 import { FinishPicker } from "@/components/finish-picker";
 import { Actions } from "@/components/basket";
@@ -16,7 +17,7 @@ export default async function ProductPage({params}:{params:Promise<{slug:string}
     <div className="detail-info"><span className="eyebrow">{product.eyebrow}</span><h1>{product.title}</h1><p>{product.blurb}</p>
     <div className="specs"><strong>DEMO ITEM · NOT FOR SALE</strong><p>{price(product.priceCents)}</p>{product.options.length ? <Suspense fallback={<p>Loading options…</p>}>
       <FinishPicker slug={slug} options={product.options}/>
-    </Suspense> : <Actions id={slug}/>}<Link className="underlink" href={"/build-my-space?item="+slug}>Check fit →</Link> <Link className="underlink" href={"/compare?ids="+slug}>Compare ↗</Link><p>Dimensions: Not confirmed</p><p>Availability: Not confirmed</p><p>Shipping: Not confirmed</p></div>
+    </Suspense> : <Actions id={slug}/>}<Link className="underlink" href={"/build-my-space?item="+slug}>{hasGeometry(slug)?"Check fit →":"Add to room budget →"}</Link> <Link className="underlink" href={"/compare?ids="+slug}>Compare ↗</Link><p>Dimensions: Not confirmed</p><p>Availability: Not confirmed</p><p>Shipping: Not confirmed</p></div>
     <button className="btn dark-btn" disabled>CHECKOUT UNAVAILABLE IN DEMO</button><p className="demo-note">No verified Shopify product data or payment collection.</p><Link className="underlink" href="/shop">← BACK TO THE EMPORIUM</Link></div></div>
   </main>;
 }

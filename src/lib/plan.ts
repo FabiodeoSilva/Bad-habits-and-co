@@ -9,6 +9,7 @@ const samples = new Map<string,number[]>([
   ["bar-cart",[36,18,35,6,12]],
   ["popcorn-machine",[24,20,54,6,12]],
 ]);
+export function hasGeometry(slug:string){return samples.has(slug)}
 const inch=z.number().int().min(0).max(1200);
 const item=z.object({
   id:z.string().refine(id=>products.some(p=>p.slug===id)),
@@ -18,7 +19,7 @@ export const room=z.object({
   width:inch.min(48),depth:inch.min(48),height:inch.min(48),
   budget:z.number().int().min(0).max(99999999)
 });
-export const schema=room.extend({items:z.array(item).max(8).refine(xs=>new Set(xs.map(x=>x.id)).size===xs.length)});
+export const schema=room.extend({items:z.array(item).max(products.length).refine(xs=>new Set(xs.map(x=>x.id)).size===xs.length)});
 export type Plan=z.infer<typeof schema>;
 export type Piece=z.infer<typeof item>;
 export const start:Plan={width:240,depth:192,height:96,budget:500000,items:[]};

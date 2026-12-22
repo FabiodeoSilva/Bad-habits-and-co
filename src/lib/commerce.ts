@@ -1,3 +1,4 @@
+import {lineLimit} from "./selection";
 import {z} from "zod";
 
 const settings=z.object({
@@ -54,7 +55,7 @@ export async function checkout(store:Store,form:FormData,ip?:string){
    if(!v.available||form.get("price-"+v.id)!==String(v.cents))throw Error("Refresh products");
    return [{merchandiseId:v.id,quantity}];
  });
- if(!lines.length||lines.length>100||form.getAll("pick").sort().join(",")!==lines.map(l=>l.merchandiseId).sort().join(","))throw Error("Invalid selection");
+ if(!lines.length||lines.length>lineLimit||form.getAll("pick").sort().join(",")!==lines.map(l=>l.merchandiseId).sort().join(","))throw Error("Invalid selection");
  const {cartCreate:r}=await request(store,`mutation Checkout($input: CartInput!) @inContext(country: US) {
  cartCreate(input:$input) { cart { checkoutUrl totalQuantity } userErrors { message } warnings { message } }
  }`,{input:{buyerIdentity:{countryCode:"US"},lines}},ip);

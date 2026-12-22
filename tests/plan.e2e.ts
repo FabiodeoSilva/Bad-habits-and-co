@@ -26,3 +26,18 @@ for(const width of [320,1440]){
  await expect(bill).toContainText("Demo $0.00");
  });
 }
+
+test("a ninth item survives sharing and reloading",async({page})=>{
+ await page.goto("/build-my-space");
+ for(let i=0;i<9;i++){
+  const row=page.locator(".studio article").nth(i);
+  await row.getByRole("button",{name:/^Add /}).click();
+  await expect(row.getByRole("button",{name:/^Remove /})).toBeVisible();
+ }
+ await page.getByText("Share plan").click();
+ const link=await page.getByLabel("Copy plan link").inputValue();
+ await page.goto(link);
+ await page.reload();
+ await expect(page.getByRole("button",{name:/^Remove /})).toHaveCount(9);
+ await expect(page.locator(".bill")).toContainText("10,459.85");
+});

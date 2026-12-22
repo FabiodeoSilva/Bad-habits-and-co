@@ -7,8 +7,9 @@ Keep COMMERCE_MODE=demo by default. Vercel previews always use demo mode. To tes
 - SHOPIFY_STOREFRONT_TOKEN set to the private Storefront API token with product access. Never expose it to browser code.
 - SHOPIFY_API_VERSION=2026-10
 - SHOPIFY_CHECKOUT_ENABLED=false until ready to test hosted checkout
+- STOREFRONT_ORIGIN set to the exact public URL origin, including scheme and any nonstandard port. Use the browser-facing address when the server has a different internal hostname.
 
-Publish products to the Headless channel and verify US prices in USD. Visit /store for the first 24 products with up to 10 variants each. Quantities reset on navigation. The rest of the catalog and cart remain demo-only. Enable hosted customer accounts and check /account opens the correct store. There is no local sign-in session or saved-item sync.
+Publish products to the Headless channel and verify US prices in USD. Visit /store for the first 24 products with up to 10 variants each. Checkout retries recover available quantities from this tab when session storage is enabled. Prices are fetched again for review. Select up to 100 distinct options. The rest of the catalog and cart remain demo-only. Enable hosted customer accounts and check /account opens the correct store. There is no local sign-in session or saved-item sync.
 
 Set SHOPIFY_CHECKOUT_ENABLED=true to allow cart creation. If Shopify hosts checkout on another domain, set SHOPIFY_CHECKOUT_HOST to that verified exact hostname without protocol or path. Test with a development store and verify the redirect and quantities before enabling production. Keep the public origin intact through any reverse proxy. Set the flag back to false and redeploy to disable checkout.
 

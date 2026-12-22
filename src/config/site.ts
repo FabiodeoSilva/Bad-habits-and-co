@@ -6,6 +6,17 @@ export const site = {
   description: "Excellent distractions for the fine art of staying in.",
   locale: "en-US",
   currency: "USD",
+  shop: {
+    kicker: "THE DEPARTMENT OF EXCELLENT DISTRACTIONS",
+    intro: "Step right up. Your spare room has been expecting you.",
+    search: "Find your next bad habit",
+  },
+  hero: {
+    kicker: "✳ PURVEYORS OF EXCELLENT DISTRACTIONS",
+    intro: "Pool tables. Arcade machines. Ridiculously good ideas for the room nobody else gets to decorate.",
+    ticker: ["NO DRESS CODE","NO EARLY NIGHTS","YOU’VE BEEN RESPONSIBLE LONG ENOUGH"],
+  },
+  footer: "GOOD TASTE. QUESTIONABLE IMPULSE CONTROL.",
   optionCopy: {
     "ledger-8ft-slate-pool-table": {label:"Felt", line:"Choose the color you’ll be blaming for that last shot."},
     "velvet-row-recliner-pair": {label:"Upholstery", line:"Two front-row seats. One very short walk to the fridge."},
