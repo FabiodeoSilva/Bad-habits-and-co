@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a wall-mounted dart cabinet with its doors open and chalk scoreboards inside</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="300" y="120" width="200" height="300" rx="6"/>
+    <rect x="160" y="120" width="140" height="300" rx="6" fill="#b71919" fill-opacity=".15"/>
+    <rect x="500" y="120" width="140" height="300" rx="6" fill="#b71919" fill-opacity=".15"/>
+    <circle cx="400" cy="250" r="80"/><circle cx="400" cy="250" r="52"/><circle cx="400" cy="250" r="22"/><circle cx="400" cy="250" r="6" fill="#b71919"/>
+    <path d="M190 160 h80 M190 190 h80 M190 220 h60 M530 160 h80 M530 190 h80 M530 220 h50"/>
+    <rect x="300" y="420" width="200" height="40" rx="4"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a square card table with folding legs and a felt top</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 260 L400 190 L640 260 L400 330 Z" fill="#b71919" fill-opacity=".3"/>
+    <path d="M160 260 L400 190 L640 260 L400 330 Z"/>
+    <path d="M160 260 v16 L400 346 L640 276 v-16"/>
+    <path d="M200 286 V470 M600 286 V470 M400 346 V500 M290 214 V350"/>
+    <circle cx="260" cy="262" r="10"/><circle cx="540" cy="262" r="10"/></g>
+</svg>

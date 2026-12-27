@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a long, narrow shuffleboard table with scoring zones marked at one end</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 280 H740 L760 320 H40 Z" fill="#b71919" fill-opacity=".25"/>
+    <path d="M60 280 H740 L760 320 H40 Z"/>
+    <path d="M640 280 L652 320 M690 280 L705 320 M720 280 L737 320"/>
+    <rect x="36" y="320" width="728" height="30" rx="4"/>
+    <path d="M90 350 v140 M250 350 v140 M550 350 v140 M710 350 v140"/>
+    <circle cx="200" cy="300" r="10" fill="#11171D"/><circle cx="676" cy="300" r="10" fill="#b71919"/></g>
+</svg>

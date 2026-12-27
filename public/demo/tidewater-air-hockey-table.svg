@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of an air hockey table with a scoring display at each goal</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 240 H630 L690 320 H110 Z" fill="#b71919" fill-opacity=".2"/>
+    <path d="M170 240 H630 L690 320 H110 Z"/>
+    <path d="M400 240 V320 M140 280 h40 M620 280 h40"/>
+    <circle cx="400" cy="280" r="24"/>
+    <rect x="106" y="320" width="588" height="44" rx="6"/>
+    <path d="M150 364 v130 M650 364 v130 M180 364 v130 M620 364 v130"/>
+    <rect x="300" y="190" width="70" height="36" rx="4"/><rect x="430" y="190" width="70" height="36" rx="4"/>
+    <circle cx="300" cy="290" r="14" fill="#11171D"/><circle cx="520" cy="272" r="18"/><circle cx="520" cy="272" r="7" fill="#11171D"/></g>
+</svg>

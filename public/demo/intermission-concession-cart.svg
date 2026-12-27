@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a rolling serving cart with a lipped top and two lower shelves</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="230" y="170" width="340" height="24" rx="4" fill="#b71919" fill-opacity=".3"/>
+    <path d="M220 160 v34 h360 v-34"/>
+    <path d="M240 194 V440 M560 194 V440"/>
+    <rect x="240" y="290" width="320" height="16" rx="3"/><rect x="240" y="400" width="320" height="16" rx="3"/>
+    <circle cx="255" cy="470" r="22"/><circle cx="545" cy="470" r="22"/>
+    <path d="M300 160 q30 -50 60 0 M420 160 q30 -60 60 0"/></g>
+</svg>

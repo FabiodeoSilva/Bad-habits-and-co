@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a deep shadowbox frame holding a folded shirt</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="220" y="80" width="360" height="440" rx="6"/>
+    <rect x="245" y="105" width="310" height="390" rx="2" fill="#b71919" fill-opacity=".12"/>
+    <path d="M330 170 L290 200 L310 250 L330 240 V420 H470 V240 L490 250 L510 200 L470 170 Q400 200 330 170 Z" fill="#FAF7F0"/>
+    <path d="M330 170 L290 200 L310 250 L330 240 V420 H470 V240 L490 250 L510 200 L470 170 Q400 200 330 170 Z"/>
+    <rect x="280" y="440" width="70" height="36" rx="3" fill="#f4c52d" fill-opacity=".5"/></g>
+</svg>

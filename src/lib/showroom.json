@@ -1,0 +1,469 @@
+[
+  {
+    "slug": "ledger-8ft-slate-pool-table",
+    "title": "The Ledger 8 ft Slate Pool Table",
+    "category": "games",
+    "eyebrow": "CALL YOUR SHOT",
+    "blurb": "An eight-foot slate pool table: hardwood frame, woven drop pockets, three felt colors. The room is the hard part.",
+    "tags": [
+      "pool",
+      "billiards",
+      "slate",
+      "table",
+      "cue"
+    ],
+    "options": [
+      "Moss",
+      "Navy",
+      "Claret"
+    ],
+    "color": "yellow",
+    "priceCents": 389000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "tidewater-air-hockey-table",
+    "title": "Tidewater 7 ft Air Hockey Table",
+    "category": "games",
+    "eyebrow": "THE PUCK STOPS HERE",
+    "blurb": "A seven-foot air hockey table with a quiet blower, electronic scoring and rounded corners. Hips everywhere say thanks.",
+    "tags": [
+      "air hockey",
+      "hockey",
+      "table",
+      "puck",
+      "electronic scoring"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 145000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "longhand-12ft-shuffleboard",
+    "title": "Longhand 12 ft Shuffleboard Table",
+    "category": "games",
+    "eyebrow": "TWELVE FEET OF SUSPENSE",
+    "blurb": "A made-to-order twelve-foot shuffleboard with a sealed hardwood playfield and adjusters for a true slide. Patience sold separately.",
+    "tags": [
+      "shuffleboard",
+      "table",
+      "weights",
+      "long"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 340000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "crossbar-foosball-table",
+    "title": "Crossbar Foosball Table",
+    "category": "games",
+    "eyebrow": "MANAGE A TINY TEAM",
+    "blurb": "A tournament-height foosball table with counterbalanced players, steel rods and a cabinet heavy enough to survive a rematch.",
+    "tags": [
+      "foosball",
+      "table soccer",
+      "table",
+      "rods"
+    ],
+    "options": [],
+    "color": "black",
+    "priceCents": 98000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "bullseye-bureau-dart-cabinet",
+    "title": "Bullseye Bureau Dart Cabinet",
+    "category": "games",
+    "eyebrow": "A POINTED REMARK",
+    "blurb": "A dart cabinet whose doors close over the board, with chalk scoreboards inside and a shelf for spares.",
+    "tags": [
+      "darts",
+      "dartboard",
+      "cabinet",
+      "wall"
+    ],
+    "options": [],
+    "color": "yellow",
+    "priceCents": 28000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "lanternfish-upright-arcade",
+    "title": "Lanternfish Upright Arcade Cabinet",
+    "category": "arcade",
+    "eyebrow": "HIGH SCORE. LOW PRODUCTIVITY.",
+    "blurb": "A full-height arcade cabinet: bright display, two-player controls and a footprint that fits a corner.",
+    "tags": [
+      "arcade",
+      "cabinet",
+      "upright",
+      "retro gaming",
+      "two player"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 220000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "quarterdeck-cocktail-arcade-table",
+    "title": "Quarterdeck Cocktail Arcade Table",
+    "category": "arcade",
+    "eyebrow": "DRINKS WITH A SIDE OF REVENGE",
+    "blurb": "A sit-down cocktail arcade table with a glass top, controls at each end and a rim for drinks.",
+    "tags": [
+      "arcade",
+      "cocktail",
+      "table",
+      "sit down",
+      "two player"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 169000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "velvet-row-recliner-pair",
+    "title": "Velvet Row Power Recliner Pair",
+    "category": "cinema",
+    "eyebrow": "THE GOOD SEATS ARE TAKEN",
+    "blurb": "Two power recliners joined by a console, with quiet motors and seats deep enough for a double feature.",
+    "tags": [
+      "recliner",
+      "seating",
+      "cinema seats",
+      "power recline",
+      "pair"
+    ],
+    "options": [
+      "Charcoal",
+      "Moss"
+    ],
+    "color": "black",
+    "priceCents": 298000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "lumen-120-fixed-screen",
+    "title": "Lumen 120 in Fixed-Frame Screen",
+    "category": "cinema",
+    "eyebrow": "ACTUAL SIZE OF THE BIG GAME",
+    "blurb": "A 120-inch fixed-frame projection screen: matte white surface and a dark border that swallows overspill.",
+    "tags": [
+      "projector screen",
+      "screen",
+      "cinema",
+      "120 inch",
+      "projection"
+    ],
+    "options": [],
+    "color": "yellow",
+    "priceCents": 64000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "intermission-concession-cart",
+    "title": "Intermission Concession Cart",
+    "category": "bar",
+    "eyebrow": "INTERMISSION ON WHEELS",
+    "blurb": "A rolling serving cart with a lipped top, two shelves and locking casters. The snacks come to you.",
+    "tags": [
+      "cart",
+      "serving cart",
+      "snacks",
+      "bar cart",
+      "rolling"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 78000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "quarterlight-bookshelf-speakers",
+    "title": "Quarterlight Bookshelf Speakers, pair",
+    "category": "audio",
+    "eyebrow": "THE NEIGHBORS HAVE REQUESTS",
+    "blurb": "A pair of compact passive bookshelf speakers: warm, even sound for small and medium rooms, no showing off.",
+    "tags": [
+      "speakers",
+      "bookshelf speakers",
+      "audio",
+      "passive",
+      "pair"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 52000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "hushmere-turntable",
+    "title": "Hushmere Belt-Drive Turntable",
+    "category": "audio",
+    "eyebrow": "PLEASE TURN OVER",
+    "blurb": "A belt-drive turntable with a switchable phono stage, a dampened plinth and two finishes. Footsteps not invited.",
+    "tags": [
+      "turntable",
+      "record player",
+      "vinyl",
+      "audio",
+      "belt drive"
+    ],
+    "options": [
+      "Walnut",
+      "Black"
+    ],
+    "color": "black",
+    "priceCents": 69000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "low-tide-media-console",
+    "title": "Low Tide Media Console",
+    "category": "audio",
+    "eyebrow": "A HOME FOR SIDE B",
+    "blurb": "A low media console: record cubbies, sliding doors and a cable spine that hides the spaghetti.",
+    "tags": [
+      "media console",
+      "console",
+      "record storage",
+      "tv stand",
+      "cabinet"
+    ],
+    "options": [],
+    "color": "yellow",
+    "priceCents": 124000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "greenroom-bar-counter",
+    "title": "Greenroom Counter-Height Bar",
+    "category": "bar",
+    "eyebrow": "LAST CALL IS YOUR CALL",
+    "blurb": "A counter-height bar with a footrail, a wipeable top and shelves on the host side. Not the kitchen. Better.",
+    "tags": [
+      "bar",
+      "counter",
+      "home bar",
+      "hosting"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 189000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "pewter-bar-stools-set",
+    "title": "Pewter Bar Stools, set of 2",
+    "category": "bar",
+    "eyebrow": "TWO REGULARS, PLEASE",
+    "blurb": "Two counter-height bar stools with swivel seats, footrings and a soft pewter finish. Built for long card games.",
+    "tags": [
+      "stools",
+      "bar stools",
+      "seating",
+      "counter stools",
+      "set"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 46000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "duskwell-globe-pendant",
+    "title": "Duskwell Globe Pendant Light",
+    "category": "lighting",
+    "eyebrow": "THE SUN HAS CLOCKED OUT",
+    "blurb": "A smoked-glass globe pendant light that throws a low, warm glow over a bar or a reading chair.",
+    "tags": [
+      "pendant",
+      "light",
+      "lighting",
+      "globe",
+      "glass"
+    ],
+    "options": [],
+    "color": "black",
+    "priceCents": 31000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "night-script-neon-sign",
+    "title": "Night Script LED Neon Sign",
+    "category": "lighting",
+    "eyebrow": "APPLAUSE IN LIGHTS",
+    "blurb": "A cursive LED neon-style sign on clear backing, with a dimmer and three colors. Says nothing, looks great.",
+    "tags": [
+      "neon",
+      "sign",
+      "led",
+      "lighting",
+      "wall decor"
+    ],
+    "options": [
+      "Coral",
+      "Ice",
+      "Amber"
+    ],
+    "color": "yellow",
+    "priceCents": 38000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "trophy-wall-display-case",
+    "title": "Trophy Wall Display Case",
+    "category": "sports",
+    "eyebrow": "DUST OFF THE GLORY DAYS",
+    "blurb": "A glass-fronted display case with adjustable shelves, a lock and soft lighting. For the trophies, not the dust.",
+    "tags": [
+      "display case",
+      "cabinet",
+      "memorabilia",
+      "trophies",
+      "glass"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 112000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "jersey-shadowbox-frame",
+    "title": "Jersey Shadowbox Frame",
+    "category": "sports",
+    "eyebrow": "RETIRE THE NUMBER",
+    "blurb": "A deep shadowbox frame for a shirt: hinged front, pin-free mounting and UV-filtering acrylic. Retire it properly.",
+    "tags": [
+      "frame",
+      "shadowbox",
+      "jersey",
+      "memorabilia",
+      "wall decor"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 24000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "walnut-brass-chess-set",
+    "title": "Walnut & Brass Chess Set",
+    "category": "oddities",
+    "eyebrow": "LONG LIVE THE QUEEN",
+    "blurb": "A walnut chess set with weighted pieces, brass-capped kings and queens, and a drawer so nobody loses a knight.",
+    "tags": [
+      "chess",
+      "board game",
+      "gift",
+      "walnut",
+      "brass"
+    ],
+    "options": [],
+    "color": "black",
+    "priceCents": 19000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "brass-dice-tower",
+    "title": "Brass Dice Tower",
+    "category": "oddities",
+    "eyebrow": "LET FATE DO THE PAPERWORK",
+    "blurb": "A small brass-and-wood dice tower with internal baffles and a felt-lined tray. Fair rolls, no arguments.",
+    "tags": [
+      "dice",
+      "dice tower",
+      "board game",
+      "gift",
+      "brass"
+    ],
+    "options": [],
+    "color": "yellow",
+    "priceCents": 6800,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "pocket-matinee-gift-box",
+    "title": "Pocket Matinee Gift Box",
+    "category": "oddities",
+    "eyebrow": "JUST ADD A BAD MOVIE",
+    "blurb": "A boxed movie-night gift: a woven throw, two enamel cups and a tin of popcorn seasoning.",
+    "tags": [
+      "gift",
+      "gift box",
+      "movie night",
+      "blanket",
+      "popcorn"
+    ],
+    "options": [],
+    "color": "cream",
+    "priceCents": 5400,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "fold-flat-card-table",
+    "title": "Fold-Flat Card Table",
+    "category": "games",
+    "eyebrow": "POKER NIGHT DISAPPEARING ACT",
+    "blurb": "A square card table with a felt top and legs that fold flat behind a door until poker night.",
+    "tags": [
+      "card table",
+      "poker",
+      "folding table",
+      "table",
+      "games"
+    ],
+    "options": [],
+    "color": "red",
+    "priceCents": 42000,
+    "verified": false,
+    "illustrated": true
+  },
+  {
+    "slug": "room-planning-consultation",
+    "title": "Room Planning Consultation, 90 min video call",
+    "category": "planning",
+    "eyebrow": "MEASURE TWICE. ARGUE ONCE.",
+    "blurb": "A 90-minute video call to plan a games room, cinema or listening corner around your actual measurements.",
+    "tags": [
+      "consultation",
+      "planning",
+      "room plan",
+      "service",
+      "video call",
+      "design"
+    ],
+    "options": [],
+    "color": "black",
+    "priceCents": 15000,
+    "verified": false,
+    "illustrated": true
+  }
+]

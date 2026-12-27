@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a low media console with sliding doors and open record cubbies</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="90" y="220" width="620" height="170" rx="8" fill="#b71919" fill-opacity=".18"/>
+    <rect x="90" y="220" width="620" height="170" rx="8"/>
+    <path d="M245 220 V390 M400 220 V390 M555 220 V390"/>
+    <path d="M110 240 V370"/><path d="M125 240 V370"/><path d="M140 240 V370"/><path d="M155 240 V370"/><path d="M170 240 V370"/><path d="M185 240 V370"/><path d="M200 240 V370"/><path d="M215 240 V370"/><path d="M230 240 V370"/>
+    <path d="M330 300 v20 M470 300 v20"/>
+    <path d="M120 390 l-10 60 M680 390 l10 60"/></g>
+</svg>

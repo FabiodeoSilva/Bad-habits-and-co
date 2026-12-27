@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Line drawing of a looping cursive LED neon sign on a clear backing</title>
+  
+  <path d="M0 520 H800" stroke="#b71919" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="none" stroke="#11171D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="110" y="170" width="580" height="260" rx="16" fill="#FAF7F0" fill-opacity=".4" stroke-dasharray="8 10"/>
+    <path d="M170 330 c20 -90 60 -100 70 -40 s20 60 50 -10 c20 -50 50 -50 60 0 c10 40 40 40 60 -10 c15 -40 50 -40 60 0 s40 50 70 -20 c15 -35 45 -35 55 10 c8 35 40 40 70 -20"
+      stroke="#b71919" stroke-width="12" opacity=".9"/>
+    <path d="M170 330 c20 -90 60 -100 70 -40 s20 60 50 -10 c20 -50 50 -50 60 0 c10 40 40 40 60 -10 c15 -40 50 -40 60 0 s40 50 70 -20 c15 -35 45 -35 55 10 c8 35 40 40 70 -20" stroke-width="3"/></g>
+</svg>
