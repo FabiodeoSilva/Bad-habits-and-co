@@ -9,7 +9,7 @@ for(const width of [320,390,768,1440]){
  };
  await page.goto("/");
  await check();
- await page.getByText("ENTER THE EMPORIUM",{exact:false}).click();
+ await page.getByText("Come on in",{exact:false}).click();
  await check();
  await page.getByRole("navigation",{name:"Departments"}).getByText("Games").click();
  await expect(page.getByRole("navigation",{name:"Departments"}).getByText("Games")).toHaveAttribute("aria-current","page");
@@ -101,4 +101,17 @@ test("search handles Unicode boundaries, normalizes filters and keeps focus",asy
  await expect(input).toBeFocused();
  await page.getByRole("link",{name:"View Jersey Shadowbox Frame"}).click();
  await expect(page.getByText("Add to room budget →")).toBeVisible();
+});
+
+test("phone menu returns focus on Escape",async({page})=>{
+ await page.setViewportSize({width:320,height:780});
+ await page.goto("/");
+ const button=page.getByRole("button",{name:"Menu"});
+ await button.click();
+ const plan=page.getByRole("link",{name:"Build My Space",exact:true});
+ await expect(plan).toBeVisible();
+ await plan.focus();
+ await page.keyboard.press("Escape");
+ await expect(button).toBeFocused();
+ await expect(plan).toBeHidden();
 });

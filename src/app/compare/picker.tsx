@@ -1,21 +1,26 @@
 "use client";
-import {useState,useEffect} from "react";
+import {useSearchParams} from "next/navigation";
 import Link from "next/link";
 import {products,departments} from "@/lib/catalog";
 import {selections} from "@/lib/discovery";
 import {price} from "@/lib/basket";
 import {Actions} from "@/components/basket";
 
-export function Compare({initial}:{initial:string[]}){
- const [ids,set]=useState(initial);
- useEffect(()=>{
-   function back(){set(selections(new URLSearchParams(location.search).get("ids")??""))}
-   window.addEventListener("popstate",back);
-   return ()=>window.removeEventListener("popstate",back);
- },[]);
+export function Compare(){
+ const query=useSearchParams();
+ const ids=selections(query.get("ids")??"");
+ function selected(slug:string,options:string[]){return options.find(value=>value===query.get("finish-"+slug))}
+ function href(slug:string,options:string[]){
+   const finish=selected(slug,options);
+   return "/products/"+slug+(finish?"?finish="+encodeURIComponent(finish):"");
+ }
  function update(next:string[]){
-   set(next);
-   history.pushState(null,"",next.length?"/compare?ids="+next.join(","):"/compare");
+   const finishes=new URLSearchParams();
+   for(const id of next){
+     const value=query.get("finish-"+id);
+     if(value)finishes.set("finish-"+id,value);
+   }
+   history.pushState(null,"",next.length?"/compare?ids="+next.join(",")+(finishes.size?"&"+finishes:""):"/compare");
  }
  const chosen=products.filter(p=>ids.includes(p.slug));
  return <main className="wrap shopping" id="main">
@@ -29,12 +34,13 @@ export function Compare({initial}:{initial:string[]}){
  })}<button onClick={()=>update([])}>Clear all</button></div></fieldset>
  <p role="status">{ids.length} selected. {ids.length===4?"Remove one to add another.":ids.length<2?"Pick "+(2-ids.length)+" more to compare.":""}</p>
  {chosen.length>0&&<div className="match">{chosen.map(p=><article key={p.slug}>
- <h2><Link href={"/products/"+p.slug}>{p.title} ↗</Link></h2>
+ <h2><Link href={href(p.slug,p.options)}>{p.title} <span className="diagonal" aria-hidden="true">↗</span></Link></h2>
  <strong>{price(p.priceCents)}</strong>
  <p>{departments.find(d=>d.id===p.category)?.name}</p>
  <p>{p.blurb}</p>
+ {selected(p.slug,p.options) && <p>Selected option · {selected(p.slug,p.options)}</p>}
  <p>Dimensions · Not confirmed</p><p>Availability · Not confirmed</p>
- {p.options.length ? <Link className="btn yellow-btn" href={"/products/"+p.slug+"#finishes"}>Choose options ↗</Link> : <Actions id={p.slug}/>}
+ {p.options.length ? <Link className="btn yellow-btn" href={href(p.slug,p.options)+"#finishes"}>Choose options <span className="diagonal" aria-hidden="true">↗</span></Link> : <Actions id={p.slug}/>}
  </article>)}</div>}
  </main>
 }

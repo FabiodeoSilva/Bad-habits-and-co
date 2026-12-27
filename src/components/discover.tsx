@@ -21,7 +21,7 @@ export function Discover({type,slug}:{type:"rooms"|"collections";slug?:string}){
       <div className="department-grid">{list.map((d,i)=><Link key={d.id} href={"/"+type+"/"+d.id} className={"department exhibit dep-"+i%3}>
         <span className="eyebrow">0{i+1} / {d.items.length} demo {d.items.length===1?"item":"items"}</span>
         <span className="department-mark" aria-hidden="true">{d.mark}</span>
-        <div className="department-caption"><h2>{d.name}</h2><p>{d.line}</p><b aria-hidden="true">↗</b></div>
+        <div className="department-caption"><h2>{d.name}</h2><p>{d.line}</p><b aria-hidden="true"><span className="diagonal" aria-hidden="true">↗</span></b></div>
       </Link>)}</div></>}
   </main>
 }

@@ -4,6 +4,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { site } from "@/config/site";
 import "./globals.css";
+import "./club.css";
 export const metadata: Metadata = {
   title: {default:site.name,template:"%s | "+site.name},
   description:site.description,

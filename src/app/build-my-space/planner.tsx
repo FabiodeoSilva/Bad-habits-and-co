@@ -1,13 +1,33 @@
 "use client";
 import Link from "next/link";
-import {useState} from "react";
+import {useState,useEffect} from "react";
 import {products} from "@/lib/catalog";
 import {price} from "@/lib/basket";
-import {box,issue,place,room,total,type Plan,type Piece} from "@/lib/plan";
+import {decode,start,box,issue,place,room,total,type Plan,type Piece} from "@/lib/plan";
 import "./plan.css";
 
-export function Planner({initial}:{initial:Plan}){
+const storageKey="showroom:latest-plan";
+export function Planner({initial,add}:{initial:Plan|null;add?:string}){
+ const [ready,load]=useState<Plan|null>(null);
+ useEffect(()=>{
+   let current=initial;
+   try{current??=decode(localStorage.getItem(storageKey)??"")}catch{}
+   current??=start;
+   if(add&&!current.items.some(p=>p.id===add)){
+     current={...current,items:[...current.items,place(current,add)]};
+   }
+   const plan=current;
+   const frame=requestAnimationFrame(()=>load(plan));
+   return ()=>cancelAnimationFrame(frame);
+ },[initial,add]);
+ return ready?<Editor initial={ready}/>:<p role="status">Opening your plan…</p>;
+}
+
+function Editor({initial}:{initial:Plan}){
  const [plan,set]=useState(initial);
+ useEffect(()=>{
+   try{localStorage.setItem(storageKey,JSON.stringify(plan))}catch{/* Sharing still works without storage. */}
+ },[plan]);
  const [link,share]=useState("");
  const [error,warn]=useState("");
  const {items,width,depth,budget}=plan;

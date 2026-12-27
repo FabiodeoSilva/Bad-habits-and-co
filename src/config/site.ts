@@ -11,10 +11,12 @@ export const site = {
     intro: "Step right up. Your spare room has been expecting you.",
     search: "Find your next bad habit",
   },
-  hero: {
-    kicker: "✳ PURVEYORS OF EXCELLENT DISTRACTIONS",
-    intro: "Pool tables. Arcade machines. Ridiculously good ideas for the room nobody else gets to decorate.",
-    ticker: ["NO DRESS CODE","NO EARLY NIGHTS","YOU’VE BEEN RESPONSIBLE LONG ENOUGH"],
+  home: {
+    first:"Finally.", second:"A room of", last:"your own.", enter:"Come on in",
+    note:"Dog has dibs.", selection:"Things we’ve agreed to call furniture", rooms:"Explore the rooms",
+    destinations:[["Movie nights","/rooms/cinema"],["Games","/rooms/games"],["Listening","/rooms/audio"],["The bar","/rooms/bar"],["All rooms","/rooms"]],
+    plan:"Build my space.", measure:"Will it fit? Let’s consult the tape measure.", start:"Plan your room",
+    gift:"For the habitual homebody.", allegedly:"For the guy who needs nothing. Allegedly.", find:"Find a gift",
   },
   footer: "GOOD TASTE. QUESTIONABLE IMPULSE CONTROL.",
   optionCopy: {

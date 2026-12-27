@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { site } from "@/config/site";
 import { lineId } from "@/lib/basket";
@@ -35,5 +36,6 @@ export function FinishPicker({slug,options}:{slug:string;options:string[]}) {
       <small>Illustrative colors. Actual shade not confirmed.</small>
     </fieldset>
     <Actions key={id} id={id}/>
+    <Link className="underlink" href={"/compare?ids="+slug+"&finish-"+slug+"="+encodeURIComponent(selected)}>Compare <span className="diagonal" aria-hidden="true">↗</span></Link>{" "}
   </>;
 }

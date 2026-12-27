@@ -267,3 +267,11 @@ Plans accept one of each catalog item, including old links with nine or more dis
 Shopify review restores eligible quantities only from same-tab session storage after failure. Client and server cap selections at 100 distinct options. Set STOREFRONT_ORIGIN to the browser-facing origin where the internal server URL differs. An isolated mock production server reproduced the origin mismatch, then verified rejection of unrelated origins and a price change from $10 to $12 retaining three units, with a new $36 subtotal for review.
 
 Local typecheck, lint, build, 25/25 Vitest and 19/19 Chromium journeys passed with no skips. No live Shopify, deployment, other browsers or full accessibility audit. Sample geometry still covers four products. This pass addresses defects without replacing the separate Shopify selection or changing account architecture.
+
+## Tabletop storefront and shopping fixes · 2026-12-26
+
+Replaced the homepage with a generated tabletop scene, illustrated catalog picks and links to rooms, planning and gifts. The mobile layout separates the notebook and den photo. Kept the headline, product links, prices and controls in HTML. Replaced missing navigation arrow glyphs with CSS. Collapsed navigation on narrow screens and shortened the shop introduction. At 390px the first listing starts at 561px and the header including the notice measures 134px.
+
+The planner restores the latest local room when adding a product. Explicit plan links take precedence. Browser storage is optional, and cross-device use still requires a shared plan link. Comparison URLs retain validated finish selections when adding or removing other items. Added browser coverage for both paths and for Escape returning focus to the menu button.
+
+Local typecheck, lint, production build, 25/25 Vitest tests and 22/22 Chromium journeys passed with zero skips. Reviewed full-page captures at 390px and 1280px. Live Shopify, other browser engines and a comprehensive WCAG audit remain untested. No production deployment.
