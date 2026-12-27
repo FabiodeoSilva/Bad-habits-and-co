@@ -275,3 +275,7 @@ Replaced the homepage with a generated tabletop scene, illustrated catalog picks
 The planner restores the latest local room when adding a product. Explicit plan links take precedence. Browser storage is optional, and cross-device use still requires a shared plan link. Comparison URLs retain validated finish selections when adding or removing other items. Added browser coverage for both paths and for Escape returning focus to the menu button.
 
 Local typecheck, lint, production build, 25/25 Vitest tests and 22/22 Chromium journeys passed with zero skips. Reviewed full-page captures at 390px and 1280px. Live Shopify, other browser engines and a comprehensive WCAG audit remain untested. No production deployment.
+
+## Prototype comparison · 2026-12-26 · b5b948f
+
+[Prototype audit](PROTOTYPE_AUDIT.md) records missing interactions, source locations, differences from the lost build and restoration checks. Chromium probes reproduced lost search matches, the discontinued Moss recliner entering the demo subtotal, missing order help and the simplified planner. The original TV guide and room editor were opened directly. No application code or Shopify changes. Full suite, other engines and live services were not run for this documentation review.
